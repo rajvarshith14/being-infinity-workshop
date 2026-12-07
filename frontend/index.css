@@ -1,7 +1,7 @@
 body{
     background: lightgrey;
     margin: 0px;
-    margin-bottom: 10%;
+    margin-bottom: 5%;
 }
 #card{
     border-style: solid;
@@ -29,7 +29,7 @@ body{
     border-style: solid;
     text-align: center;
     background-color: burlywood;
-    margin-bottom: 10%;
+    margin-bottom: 5%;
     padding: 10px;
 }
 
